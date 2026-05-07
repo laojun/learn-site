@@ -1,0 +1,44 @@
+site_name: 我的 Python 学习笔记
+site_description: 从零开始的 Python 学习记录
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tabs # 顶部标签导航
+    - navigation.top # 返回顶部按钮
+    - search.highlight # 搜索高亮
+    - content.code.copy # 代码块复制按钮
+  palette:
+    - scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换暗色模式
+    - scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换亮色模式
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences # 支持嵌套代码块
+  - pymdownx.inlinehilite # 内联代码高亮
+  - admonition # 提示框
+  - footnotes
+
+plugins:
+  - search
+
+# 定义导航栏
+nav:
+  - 首页: index.md
+  - 基础篇:
+      - Python 入门: basics/hello-world.md
+      - 数据类型: basics/data-types.md
+  - 进阶篇:
+      - 面向对象: advanced/oop.md
+      - 生成器与迭代器: advanced/generators.md
+  - 代码示例:
+      - 示例1：冒泡排序: examples/bubble-sort.md
